@@ -12,10 +12,18 @@ public class AddPlace {
 	private String language;
 	private Location location;
 	private List<String> types;
+	
+	
 	public int getAccuracy() {
+		System.out.println("GitDemo user2-1");
+		System.out.println("GitDemo user2-2");
 		return accuracy;
+		
 	}
+	
+	
 	public void setAccuracy(int accuracy) {
+		System.out.println("Changes made from Develop branch");
 		this.accuracy = accuracy;
 	}
 	public String getName() {

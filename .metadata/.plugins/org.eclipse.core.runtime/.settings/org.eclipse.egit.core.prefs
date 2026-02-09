@@ -1,3 +1,8 @@
+<<<<<<< HEAD
 GitRepositoriesView.GitDirectories=C\:\\Users\\Pradeep Shukla\\GitDemo\\.git;
 GitRepositoriesView.GitDirectories.relative=C\:\\Users\\Pradeep Shukla\\GitDemo\\.git;
+=======
+GitRepositoriesView.GitDirectories=C\:\\Users\\Pradeep Shukla\\Gitstuff\\.git;
+GitRepositoriesView.GitDirectories.relative=C\:\\Users\\Pradeep Shukla\\Gitstuff\\.git;
+>>>>>>> e2d08b8b024eb6d2d17b54a4ac62db082149054f
 eclipse.preferences.version=1

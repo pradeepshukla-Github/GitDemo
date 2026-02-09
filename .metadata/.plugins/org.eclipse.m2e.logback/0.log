@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 2026-02-09 17:18:42,965 [Worker-5: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
 2026-02-09 17:19:23,085 [Worker-8: Importing Maven projects] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: bdd:APIFramework:0.0.1-SNAPSHOT @ C:\Users\Pradeep Shukla\GitDemo\pom.xml.
 2026-02-09 17:19:23,869 [Worker-8: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /APIFramework/src/main/java
@@ -25,3 +26,6 @@
 2026-02-09 17:31:55,449 [Worker-22: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Pradeep Shukla\GitDemo\src\main\resources
 2026-02-09 17:31:55,451 [Worker-22: Building] WARN  o.a.m.s.f.DefaultMavenResourcesFiltering - Using platform encoding (Cp1252 actually) to copy filtered resources, i.e. build is platform dependent!
 2026-02-09 17:31:55,452 [Worker-22: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\Pradeep Shukla\GitDemo\src\test\resources
+=======
+2026-02-09 17:15:39,188 [Worker-4: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+>>>>>>> e2d08b8b024eb6d2d17b54a4ac62db082149054f
