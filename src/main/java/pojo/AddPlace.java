@@ -19,6 +19,7 @@ public class AddPlace {
 		this.accuracy = accuracy;
 	}
 	public String getName() {
+		System.out.println("GitStuff-Demo merge1");
 		return name;
 	}
 	public void setName(String name) {
