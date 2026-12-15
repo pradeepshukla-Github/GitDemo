@@ -23,9 +23,11 @@ public class AddPlace {
 	
 	
 	public void setAccuracy(int accuracy) {
+		System.out.println("Changes made from Develop branch");
 		this.accuracy = accuracy;
 	}
 	public String getName() {
+		System.out.println("GitStuff-Demo merge1");
 		return name;
 	}
 	public void setName(String name) {
