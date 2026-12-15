@@ -1,1 +1,8 @@
-/target/
+# Eclipse workspace metadata
+.metadata/
+
+# Maven generated files
+target/
+
+# Java compiled files
+*.class
